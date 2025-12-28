@@ -1,4 +1,5 @@
 import { test, expect } from '@playwright/test';
+import { hasSubscribers } from 'diagnostics_channel';
 test.describe.configure({timeout: 30000})
 
 // test("validate valid username and password",async function({page}){
@@ -38,3 +39,22 @@ await page.waitForTimeout(2000)
 await page.locator('#cars').selectOption([{label:'Opel'},{label:'Audi'}])
 
 })
+
+
+////if yor are the one who is developing framewor fron scratch 
+//1.start writing test case
+//2.create aproject in git hasSubscribers//
+//3. initialise the git inside your local system git initi
+//4.add the code to the local repo git add .(add all files) git add filepath
+//5.commit changes to local git git commit -m"message""
+//6. create an branch inside reop git branch -M master(checking branch git branch)
+//7.connect with remote git repo  git remote  add origin "https://github.com/apirest10-dot/Play1.git" 
+//8. push the code to the remote repo git push -u origin master
+
+//2nd step
+//any new feature
+//0.Move to the master branch- git checkout master
+//1. pull the changes from remote repository - git pull
+//2.create a new branch  - git checkout - b branchname[feature name]
+//3. star writing testcase and commit -  git commit -m "commot message"
+//4.push the code to the remote repo git push -u origin newbranchname
